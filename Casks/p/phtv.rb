@@ -1,9 +1,9 @@
 cask "phtv" do
   arch arm: "arm64", intel: "intel"
 
-  version "3.7.21"
-  sha256 arm:   "ca60cfadeb1dd99dc9b725e283fbd254e96b20a00ae2eb0fabe53bef67439752",
-         intel: "741ebc390e68e8e67d45a2df9c72a730384ef953b9698880230ffde5436a5c1a"
+  version "3.7.22"
+  sha256 arm:   "d15b86f5d34b5a7137fdb6120f2a0e38caf4ddc61386767a783cad2941837268",
+         intel: "56cddd64a787aa509e1ef9dca99fd65df2cc9f0660c2a14c616a62c6a9a44628"
 
   url "https://github.com/PhamHungTien/PHTV/releases/download/v#{version}/PHTV-#{version}-#{arch}.dmg"
   name "PHTV"
