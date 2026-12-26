@@ -2,11 +2,11 @@ cask "iloader" do
   arch arm: "aarch64", intel: "amd64"
   os macos: "iloader-darwin-universal.dmg", linux: "iloader-linux-#{arch}.AppImage"
 
-  version "2.4.6"
-  sha256 arm:          "627c616deb4977e37336094e1616dc211a10ade434173d00c1330e3fc18b43d3",
-         intel:        "627c616deb4977e37336094e1616dc211a10ade434173d00c1330e3fc18b43d3",
-         arm64_linux:  "293749310a8774cec004580af1f35f480fb309d06beeae94f5031c7ea9eb9fa0",
-         x86_64_linux: "b891fdf177c88c1f724f32a0ca8d3aa66c0bf511b7e422fa512fc68e0c4bbe46"
+  version "2.4.7"
+  sha256 arm:          "5865e5eaacdc30962d21d95a9775bbf0fcc41261d133f7c6eaa6d25d18011ad4",
+         intel:        "5865e5eaacdc30962d21d95a9775bbf0fcc41261d133f7c6eaa6d25d18011ad4",
+         arm64_linux:  "586da600fc425cce9ae1096c5f292168f34fcc5daac4ab9486340bd3429c29bf",
+         x86_64_linux: "7b290ce2507ad7e158d66c30739ae32b4eae23c25b217f8622943d230e80b434"
 
   on_macos do
     auto_updates true
